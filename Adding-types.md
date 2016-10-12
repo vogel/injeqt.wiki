@@ -14,7 +14,7 @@ To allow object of given type `T` to be created by their default constructor fol
 * `T` must be derived from `QObject` (directly or indirectly)
 * `T` must use `Q_OBJECT` macro
 * `T` must have a default constructor marked with `Q_INVOKABLE`
-* call to `add_type<T>();` must be present in exactly one module of injector
+* call to `add_type<T>()` must be present in exactly one module of injector
 
 For example, following class `Configuration` meets these requirements:
 
@@ -42,8 +42,8 @@ To allow object of given type `T` to be created by factory `F` following require
 * `T` must be derived from `QObject` (directly or indirectly)
 * `T` must use `Q_OBJECT` macro
 * `F` must be known to injector
-* `F` must have exactly one method marked Q_INVOKABLE that returns T* and takes no parameters
-* call to `add_factory<T, F>();` must be present in exactly one module of injector
+* `F` must have exactly one method marked `Q_INVOKABLE` that returns `T*` and takes no parameters
+* call to `add_factory<T, F>()` must be present in exactly one module of injector
 
 For example, following class `Configuration` meets these requirements:
 
