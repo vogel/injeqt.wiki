@@ -2,9 +2,9 @@
 
 Injeqt must know about types that it will have to inject as dependencies into your objects. There are currently three ways to do it, depending on how the object are constructed:
 
-* [[By default constructor|#by-default-constructor]]
-* [[By factory|by-factory]]
-* [[With already existing instance|with-already-existing-instance]]
+* [By default constructor](#by-default-constructor)
+* [By factory](#by-factory)
+* [With already existing instance](#with-already-existing-instance)
 
 All of these methods require calling appropriate method in [Module](Modules) constructor.
 
