@@ -6,7 +6,7 @@ Module is an object that collects types for injection. Usually injector is creat
 
 Module classes must derive from `injeqt::module` and do all their work in constructor. Here is a simple example:
 
-    class KADUAPI ConfigurationModule : public injeqt::module
+    class ConfigurationModule : public injeqt::module
     {
     public:
         ConfigurationModule()
