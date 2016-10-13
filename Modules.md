@@ -29,14 +29,4 @@ This responsibility can also be moved to owner of injector, which in such a case
 
 ## Adding modules to injector
 
-When all your modules are ready, it is time to add them into injector. Injector accepts modules as vector of `std::make_unique<injeqt::module>`:
-
-    auto modules = std::vector<std::unique_ptr<injeqt::module>>{};
-    modules.emplace_back(std::make_unique<ConfigurationModule>());
-    modules.emplace_back(std::make_unique<UserModule>());
-    modules.emplace_back(std::make_unique<BookModule>());
-
-    auto injector = injeqt::injector{std::move(modules)};
-
-And injector is ready to use.
-
+When you have all your modules ready you can [create injector](Creating injector).
