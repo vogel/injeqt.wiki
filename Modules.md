@@ -29,4 +29,4 @@ This responsibility can also be moved to owner of injector, which in such a case
 
 ## Adding modules to injector
 
-When you have all your modules ready you can [create injector](Creating injector).
+When you have all your modules ready you can [create injector](Creating-injector).
