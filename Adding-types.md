@@ -16,6 +16,12 @@ To allow object of given type `T` to be created by their default constructor fol
 * `T` must have a default constructor marked with `Q_INVOKABLE`
 * call to `add_type<T>()` must be present in exactly one module of injector
 
+Objects created by default constructor have following properties:
+* are owned by injector
+* their dependencies are resolved and `INJEQT_SET` method called
+* their `INJEQT_INIT` methods are called after all `INJEQT_SET` methods
+* their `INJEQT_DONE` methods are called before destruction, when all dependencies are still available
+
 For example, following class `Configuration` meets these requirements:
 
     class Configuration : public QObject
@@ -34,8 +40,6 @@ For example, following class `Configuration` meets these requirements:
         }
     };
 
-Injector takes ownership of objects created in such way - there is no need to free them.
-
 ## By factory
 
 To allow object of given type `T` to be created by factory `F` following requirements must be met:
@@ -44,6 +48,10 @@ To allow object of given type `T` to be created by factory `F` following require
 * `F` must be known to injector
 * `F` must have exactly one method marked `Q_INVOKABLE` that returns `T*` and takes no parameters
 * call to `add_factory<T, F>()` must be present in exactly one module of injector
+
+Objects created by factory have following properties:
+* are not owned by injector, it is advised to make them owned by their factory classes
+* their `INJEQT_SET`, `INJEQT_INIT` and `INJEQT_DONE` methods are ignored
 
 For example, following class `Configuration` meets these requirements:
 
@@ -72,7 +80,7 @@ For example, following class `Configuration` meets these requirements:
         }
     };
 
-Injector takes ownership of objects created by factories - there is no need to free them. `std::unique_ptr<T>` cannot be used instead of `T` as a return type of factory method because of limitation in Qt reflection capabilities.
+`std::unique_ptr<T>` cannot be used instead of `T` as a return type of factory method because of limitation in Qt reflection capabilities.
 
 Factory class must be available to injector, but can be added in any module and in any of ways presented here.
 
@@ -82,6 +90,9 @@ Sometimes it is required to provide injector with already created instance of a 
 * `T` must be derived from `QObject` (directly or indirectly)
 * `T` must use `Q_OBJECT` macro
 
+Objects added as ready have following properties:
+* are not owned by injector, it is advised to make them owned by their module
+* their `INJEQT_SET`, `INJEQT_INIT` and `INJEQT_DONE` methods are ignored
 
 For example, following class `Configuration` meets these requirements:
 
@@ -102,5 +113,3 @@ For example, following class `Configuration` meets these requirements:
             add_ready_object<Configuration>(m_configuration.get());
         }
     };
-
-In this case injector does not take ownership of this object, so it must be either owned by module or by owner of module or injector (object must outlive injector).
