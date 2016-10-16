@@ -1,6 +1,6 @@
 ## Adding modules to new injector
 
-When all your [modules](Modules) are ready, it is time to add them into injector. Injector accepts modules as vector of `std::make_unique<injeqt::module>`:
+When all your [modules](Module) are ready, it is time to add them into injector. Injector accepts modules as vector of `std::make_unique<injeqt::module>`:
 
     auto modules = std::vector<std::unique_ptr<injeqt::module>>{};
     modules.emplace_back(std::make_unique<ConfigurationModule>());
