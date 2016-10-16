@@ -23,3 +23,7 @@
  * [[injeqt::injector::get]]
  * [[injeqt::injector::inject_into]]
  * [[injeqt::injector::instantiate_all_with_type_role]]
+ * [[INJEQT_SET]]
+ * [[INJEQT_INIT]]
+ * [[INJEQT_DONE]]
+ * [[INJEQT_TYPE_ROLE]]
