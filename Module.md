@@ -4,7 +4,7 @@ Module is an object that collects types for injection. Usually injector is creat
 
 ## Definition
 
-Module classes must derive from `injeqt::module` and do all their work in constructor. Here is a simple example:
+Module classes must derive from [[injeqt::module]] and do all their work in constructor. Here is a simple example:
 
     class ConfigurationModule : public injeqt::module
     {
@@ -23,10 +23,10 @@ This module makes three types available to each injector that includes that modu
 
 ## Responsibilities
 
-Providing list of class is not the only one responsibility of module. If `add_ready_object` method is used, then it is generally a good idea to make module an owner of object added with that method (e.g. make module responsible for destroying this object at end of module lifetime).
+Providing list of class is not the only one responsibility of module. If [[injeqt::module::add_ready_object]] method is used, then it is generally a good idea to make module an owner of object added with that method (e.g. make module responsible for destroying this object at end of module lifetime).
 
-This responsibility can also be moved to owner of injector, which in such a case should ensure that any object added with `add_ready_object` method outlives the injector.
+This responsibility can also be moved to owner of injector, which in such a case should ensure that any object added with [[injeqt::module::add_ready_object]] method outlives the injector.
 
 ## Adding modules to injector
 
-When you have all your modules ready you can [create injector](Creating-injector).
+When you have all your modules ready you can create [[injector]].
