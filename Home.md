@@ -4,6 +4,7 @@
  * [[Introduction]]
  * [[Features]]
  * [[Qt relationshipt]]
+ * [[Design philosophy]]
  * [[Status]]
 * Installation
  * [[Building]]
