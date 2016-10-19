@@ -47,8 +47,8 @@
 
 ### Throws
 
-* `qobject_type` when T is `QObject`, not derived from it
-* `qobject_type` when F is `QObject`, not derived from it
+* `qobject_type` when `T` is `QObject`, not derived from it
+* `qobject_type` when `F` is `QObject`, not derived from it
 * `unique_factory_method_not_found` when F does not have exactly one method marked `Q_INVOKABLE` that returns `T*` and takes no parameters
 
 ### Object initialization
