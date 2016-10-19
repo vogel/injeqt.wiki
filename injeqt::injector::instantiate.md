@@ -1,18 +1,18 @@
 ### Description
 
-`injeqt::injector::get` instantiates object of given type with all of its dependencies and then returns that object. If object has already been instantiated, it is returned.
+`injeqt::injector::instantiate` instantiates object of given type with all of its dependencies. If object has already been instantiated, nothing is done.
 
 ### Syntax
 
-    auto o = get<T>();
+    instantiate<T>();
 
 ### Call site
 
-`get` is typically called after injector creation to run application or do additional setup.
+`instantiate` is typically called after injector creation to run service objects.
 
 ### Example
 
-    injector.instantiate<Application>()->exec();
+    injector.instantiate<HttpListenerService>();
 
 ### Requirements
 
