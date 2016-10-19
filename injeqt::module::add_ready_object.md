@@ -38,10 +38,6 @@
 
 ### Throws
 
-	 * @throw qobject_type when passed type @p T represents QObject
-	 * @throw invalid_qobject when passed @p object is nullptr or does not have valid QMetaObject
-	 * @throw interface_not_implemented when passed @p object does not implements type @p T
-
 * `qobject_type` when `T` is `QObject`, not derived from it
 * `invalid_qobject` when `object` is `nullptr`
 * `interface_not_implemented` when `object` does not points to object of type `T` or type derived from `T`
