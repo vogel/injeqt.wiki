@@ -37,7 +37,7 @@
 
 ### Throws
 
-* `qobject_type` when T is `QObject`, not derived from it
+* `qobject_type` when `T` is `QObject`, not derived from it
 * `default_constructor_not_found` when T does not have default constructor marked with `Q_INVOKABLE`
 
 ### Object initialization
