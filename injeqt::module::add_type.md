@@ -6,6 +6,10 @@
 
     add_type<T>();
 
+### Call site
+
+`add_type` is typically only called from constructors of types inheriting from [[injeqt::module]]. Calls to `add_type` made after module is passed to [[injeqt::injector]] constructor are meaningless and have no effect.
+
 ### Example
 
     class Configuration : public QObject
