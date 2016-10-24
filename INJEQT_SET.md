@@ -13,6 +13,14 @@ Method tagged with `INJEQT_SET` must be declared as slot (usually private), beca
 
 All `INJEQT_SET` methods of an object (defined it its type or in its ancestors) are called before any of the `INJEQT_INIT` methods. Order of calling `INJEQT_SET` methods in unspecified.
 
+`INJEQT_SET` methods are called for objects:
+* added with [[injeqt::injector::add_type]]
+* added with [[injeqt::injector::add_factory]]
+* passed as parameters to [[injeqt::injector::injeqt_into]]
+
+`INJEQT_SET` methods are not called for objects:
+* added with [[injeqt::injector::add_ready_object]]
+
 ### Example
 
     private slots:
