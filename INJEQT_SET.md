@@ -16,7 +16,7 @@ All `INJEQT_SET` methods of an object (defined it its type or in its ancestors) 
 `INJEQT_SET` methods are called for objects:
 * added with [[injeqt::module::add_type]]
 * added with [[injeqt::module::add_factory]]
-* passed as parameters to [[injeqt::module::injeqt_into]]
+* passed as parameters to [[injeqt::injector_inject_into]]
 
 `INJEQT_SET` methods are not called for objects:
 * added with [[injeqt::module::add_ready_object]]
