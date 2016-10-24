@@ -14,12 +14,12 @@ Method tagged with `INJEQT_INIT` must be declared as slot (usually private), bec
 All `INJEQT_INIT` methods of an object (defined it its type or in its ancestors) are called after all of the `INJEQT_SET` methods. Order of calling `INJEQT_INIT` methods in unspecified.
 
 `INJEQT_INIT` methods are called for objects:
-* added with [[injeqt::injector::add_type]]
-* added with [[injeqt::injector::add_factory]]
-* passed as parameters to [[injeqt::injector::injeqt_into]]
+* added with [[injeqt::module::add_type]]
+* added with [[injeqt::module::add_factory]]
+* passed as parameters to [[injeqt::injector::inject_into]]
 
 `INJEQT_INIT` methods are not called for objects:
-* added with [[injeqt::injector::add_ready_object]]
+* added with [[injeqt::module::add_ready_object]]
 
 ### Example
 
