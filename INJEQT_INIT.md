@@ -15,11 +15,11 @@ All `INJEQT_INIT` methods of an object (defined it its type or in its ancestors)
 
 `INJEQT_INIT` methods are called for objects:
 * added with [[injeqt::module::add_type]]
-* added with [[injeqt::module::add_factory]]
 * passed as parameters to [[injeqt::injector::inject_into]]
 
 `INJEQT_INIT` methods are not called for objects:
 * added with [[injeqt::module::add_ready_object]]
+* added with [[injeqt::module::add_factory]]
 
 ### Example
 
