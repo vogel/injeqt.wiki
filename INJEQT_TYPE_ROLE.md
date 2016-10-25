@@ -6,16 +6,16 @@
 
     class Name : public QObject
     {
-	Q_OBJECT
-	INJEQT_TYPE_ROLE("ROLE")
+        Q_OBJECT
+        INJEQT_TYPE_ROLE("ROLE")
     }
 
 ### Example
 
     class HttpListenerService : public QObject
     {
-	Q_OBJECT
-	INJEQT_TYPE_ROLE("SERVICE")
+        Q_OBJECT
+        INJEQT_TYPE_ROLE("SERVICE")
     }
 
     injector.instantiate_all_with_type_role("SERVICE");
