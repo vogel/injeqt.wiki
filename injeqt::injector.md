@@ -6,11 +6,11 @@ To teach injector of types in your application, create it with list of [[modules
 
 ### Constructors
 
-#### `explicit injector(std::vector<std::unique_ptr<module>> modules)`
+* `explicit injector(std::vector<std::unique_ptr<module>> modules)`
 
 This constructor creates injector that knows about all of types added in constructor of `modules` objects. Injector takes ownership of all `modules` objects. No other objects are instantiated at this moment.
 
-#### `explicit injector(std::vector<injector *> super_injectors, std::vector<std::unique_ptr<module>> modules)`
+* `explicit injector(std::vector<injector *> super_injectors, std::vector<std::unique_ptr<module>> modules)`
 
 This constructor creates injector that knows about all of types added in constructor of `modules` objects and also of all types that `super_injectors` know of. Injector takes ownership of all `modules` objects. No other objects are instantiated at this moment. When an object belonging to one of `super_injectors` types is requested, then instance from that `super_injector` is used. This allows for reusing of existing master objects in subinjectors.
 
