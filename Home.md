@@ -12,14 +12,12 @@
 * Adding to project
  * [[Add using CMake]]
 * Concepts
- * [[Module]]
- * [[Injector]]
+ * [[Module - injeqt::module|injeqt::module]]
+ * [[Injector - injeqt::injector|injeqt::injector]]
 * Reference
- * [[injeqt::module]]
  * [[injeqt::module::add_type]]
  * [[injeqt::module::add_factory]]
  * [[injeqt::module::add_ready_object]]
- * [[injeqt::injector]]
  * [[injeqt::injector::get]]
  * [[injeqt::injector::inject_into]]
  * [[injeqt::injector::instantiate]]
