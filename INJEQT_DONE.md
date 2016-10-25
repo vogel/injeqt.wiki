@@ -24,4 +24,4 @@ All `INJEQT_DONE` methods of an object (defined it its type or in its ancestors)
 ### Example
 
     private slots:
-        INJEQT_INIT void disconnectFromDependencies();
+        INJEQT_DONE void disconnectFromDependencies();
