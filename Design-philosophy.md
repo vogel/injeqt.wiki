@@ -4,7 +4,7 @@ Injeqt is created with only one task to do - to provide dependency injection for
 
 ## Simplicity
 
-Injeqt does not have any advanced features like scopes (these can be emualted with [subinjectors](../Subinjectors)), nor advanced bindings known from Guice.
+Injeqt does not have any advanced features like scopes (these can be emualted with [[subinjectors|Subinjector]], nor advanced bindings known from Guice.
 
 Resolving objects is done only with types - if a given interface is requested, and only one registered object implements it - it is provided. If more than two objects implement that interface - exception is thrown.
 
