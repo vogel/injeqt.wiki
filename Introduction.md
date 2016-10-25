@@ -5,12 +5,12 @@ For example, if you need a class that manipulates data (lets make in contacts) f
     class ContactsModel
     {
     public:
-      ContactsModel()
-      {
-        mDatabase = std::make_unique<ContactDatabase>(...);
-      }
-      void addContact(const Contact &contact);
-      ...
+        ContactsModel()
+        {
+            mDatabase = std::make_unique<ContactDatabase>(...);
+        }
+        void addContact(const Contact &contact);
+        ...
     };
 
 This implementation bounds `ContactsModel` with specific implementation of `ContactDatabase`. It also hides dependency on `ContactDatabase` from interface, making it harder to reason about and do unit tests.
@@ -19,16 +19,16 @@ Here is version which uses Injeqt for dependency injection:
 
     class ContactsModel : public QObject
     {
-      Q_OBJECT
+        Q_OBJECT
     public:
-      Q_INVOKABLE ContactsModel() {}
-      void addContact(const Contact &contact);
-      ...
+        Q_INVOKABLE ContactsModel() {}
+        void addContact(const Contact &contact);
+        ...
     public slots:
-      INJEQT_SET void setContactsDatabase(ContactDatabase *db)
-      {
-        mDatabase = db;
-      }
+        INJEQT_SET void setContactsDatabase(ContactDatabase *db)
+        {
+            mDatabase = db;
+        }
     };
 
 This version clearly exposes `ContactDatabase` as runtime dependency of `ContactsModel`. It is also easy to turn `ContactDatabase` into interface and provide real implementation with proper configuration of an Injeqt [[module|injeqt::module]]. Modularity increased, and testing becomes easy, as you can now make `ContactsModel` use mocked version of `ContactDatabase`.
