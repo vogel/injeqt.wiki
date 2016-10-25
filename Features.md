@@ -23,7 +23,7 @@ of objects created with default constructor.
 ### Injection into existing objects
 
 Injeqt can also call [[INJEQT_SET]] methods on objects created outside injector infrastructure.
-Call [[injeqt::injector::injeqt_into]] to do that. It will also call [[INJEQT_INIT]] methods
+Call [[injeqt::injector::inject_into]] to do that. It will also call [[INJEQT_INIT]] methods
 after setting all services. No [[INJEQT_DONE]] methods are called before destruction of such object.
 
 ### Small interface
