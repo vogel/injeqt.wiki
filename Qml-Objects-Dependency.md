@@ -1,1 +1,0 @@
-great work ! how can i build and use this in windows? can i use qml objects as dependency?
