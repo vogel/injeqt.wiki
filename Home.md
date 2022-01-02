@@ -3,7 +3,7 @@
 * General
  * [[Introduction]]
  * [[Features]]
- * [[Qt relationshipt]]
+ * [[Qt relationship]]
  * [[Design philosophy]]
  * [[Status]]
 * Installation
